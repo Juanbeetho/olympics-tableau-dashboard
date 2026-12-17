@@ -72,14 +72,10 @@ All calculated fields are documented in [`docs/dashboard_plan.md`](docs/dashboar
 ---
 
 ## Design Choices
-- **F-pattern layout:** logo and title on the first line, key figures on the second, and the most important chart on the left, where readers look first.
-
-  ![Wireframe](images/dashboard_wireframe.png)
-
+- **F-pattern layout:** logo and title on the first line, key figures on the second, and the most important chart on the left, where readers look first. The layout plan is in [`docs/dashboard_plan.md`](docs/dashboard_plan.md).
 - **Meaningful colors:** gold `#D4AF37`, silver `#A8A9AD`, bronze `#CD7F32` for medals; one consistent color per gender; Olympic blue `#0081C8` for single-series charts.
 - **Consistent formatting:** title case titles, axis titles with units, thousands separators, no unnecessary gridlines.
 - **Generic Desktop size** (1366 × 768) so the dashboard fits a standard screen.
-
 ---
 
 ## Repository Structure
