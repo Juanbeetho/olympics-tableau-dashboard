@@ -1,0 +1,20 @@
+# Raw data (download from Kaggle, see data/README.md)
+data/*.csv
+data/*.pkl
+data/*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Tableau temporary files
+*.tmp
+~*.twb*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
